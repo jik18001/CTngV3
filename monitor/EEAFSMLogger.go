@@ -282,6 +282,16 @@ func (l *FSMLoggerEEA) GetSignatureListLength() int {
 	return len(l.Signaturelist)
 }
 
+// GetSignatureList returns a copy of the collected signature fragments.
+func (l *FSMLoggerEEA) GetSignatureList() []def.SigFragment {
+	l.lock.RLock()
+	defer l.lock.RUnlock()
+
+	sigs := make([]def.SigFragment, len(l.Signaturelist))
+	copy(sigs, l.Signaturelist)
+	return sigs
+}
+
 func (l *FSMLoggerEEA) IsSignaturePresent() bool {
 	l.lock.RLock()
 	defer l.lock.RUnlock()

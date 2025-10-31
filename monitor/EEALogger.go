@@ -612,7 +612,7 @@ func transparency_partial_signature_handler(m *MonitorEEA, w http.ResponseWriter
 	fmt.Println("number of partial Signatures: ", fsmlogger.GetSignatureListLength())
 	//fmt.Println("number of partial Signatures: ", fsmlogger.Signaturelist)
 	if fsmlogger.GetSignatureListLength() == m.Settings.Mal+1 {
-		sig := m.Aggregate(fsmlogger.Signaturelist)
+		sig := m.Aggregate(fsmlogger.GetSignatureList())
 		fsmlogger.SetField("Signature", sig)
 		//fsmlogger.Signature = sig
 		// Retrieve the start time
