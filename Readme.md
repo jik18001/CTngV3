@@ -42,7 +42,7 @@ in the project root directory
 - 2. This repository does not simulate Logger/CA misbehaviors. 
 
 
-## Running Tests with Deterlab TestBed (Sphere Research infrasture)
+## Running Tests with Deterlab TestBed (Sphere Research infrastructure)
 
 Link to the testbed: 
 
@@ -52,11 +52,9 @@ https://launch.sphere-testbed.net/
 # Model 
 The model file creates a star topology as shown in the figure below: 
 
-![image](https://github.com/user-attachments/assets/ebc51907-91f9-44cf-89da-249f72210f03)
+![System Topology](./topo.png)
 
-Every entity (including a control node) is connected to the backbone router via a 100Mbps access link. 
-
-
+Every entity (including a control node) is connected to the backbone router via a 1000Mbps access link. 
 
 # Operations from the XDC
 ## 1. Generate Inventory
@@ -223,7 +221,9 @@ rm -rv output output.tar.gz monitor_files
    ```
 
 # Results
-### K = f + 1
+We present the results with EEA version with different choice of K (number of data shards), K = f+1 is the results we included in our initial submission to NDSS' 2026 and we later changed to K = floor (n/2) due to its better overall performance. Note that the default version was not modified; thus, the green line in both graphs represents the same data. Any apparent difference is only due to the scaling of the *y*-axis.
+
+###  K = f + 1
 Results were obtained by Damon James from the University of Connecticut using CTngV3 repository with Commit ID:
 ```
 fe0941c
@@ -233,7 +233,7 @@ Link:
 https://github.com/jik18001/CTngV3/commit/fe0941cc115a9085c43b0c48cf64c95086f338dd
 ```
 
-![image](https://github.com/user-attachments/assets/79f05636-7404-4c56-97e3-672516a68a67)
+![Before K Change](./BeforeKchange.png)
 
 ### K = floor (n/2)
 Results were obtained using CTngV3 repository with Commit ID (Only 4 LoC change): 
@@ -244,6 +244,6 @@ Link:
 ```
 https://github.com/jik18001/CTngV3/commit/62705624cb16bdd9e9a7eb46281bc43590a4b61e
 ```
-<img width="978" height="641" alt="image" src="https://github.com/user-attachments/assets/ff1755a3-6d00-461e-9d64-72f8d0eaf3de" />
+![After K Change](./AfterKchange.png)
 
 
