@@ -300,6 +300,16 @@ func (ca *FSMCAEEA) GetSignatureListLength() int {
 	return len(ca.Signaturelist)
 }
 
+// GetSignatureList returns a copy of the collected signature fragments.
+func (ca *FSMCAEEA) GetSignatureList() []def.SigFragment {
+	ca.lock.RLock()
+	defer ca.lock.RUnlock()
+
+	sigs := make([]def.SigFragment, len(ca.Signaturelist))
+	copy(sigs, ca.Signaturelist)
+	return sigs
+}
+
 func (ca *FSMCAEEA) IsSignaturePresent() bool {
 	ca.lock.RLock()
 	defer ca.lock.RUnlock()

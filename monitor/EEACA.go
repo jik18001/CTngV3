@@ -490,7 +490,7 @@ func revocation_partial_signature_handler(m *MonitorEEA, w http.ResponseWriter, 
 	fsmca.AddSignatureFragment(sigfrag)
 	fmt.Println("number of partial Signatures: ", fsmca.GetSignatureListLength())
 	if fsmca.GetSignatureListLength() == m.Settings.Mal+1 {
-		sig := m.Aggregate(fsmca.Signaturelist)
+		sig := m.Aggregate(fsmca.GetSignatureList())
 		fsmca.SetField("Signature", sig)
 
 		startTime := fsmca.GetStartTime()
