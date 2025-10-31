@@ -11,6 +11,7 @@ require (
 )
 
 require (
+	github.com/herumi/bls-eth-go-binary v1.37.0 // indirect
 	github.com/klauspost/cpuid/v2 v2.2.6 // indirect
 	golang.org/x/sync v0.5.0 // indirect
 	golang.org/x/sys v0.5.0 // indirect

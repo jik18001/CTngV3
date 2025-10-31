@@ -1,0 +1,12 @@
+# /healthz
+# Started: 2025-10-31T05:09:29Z
+
+=== healthz ===
+Time: 2025-10-31T05:09:29.669271388Z
+Method: GET
+URL: http://127.0.0.1:8080/healthz
+Status: 200
+Body:
+ok
+
+# Finished: 2025-10-31T05:09:30Z

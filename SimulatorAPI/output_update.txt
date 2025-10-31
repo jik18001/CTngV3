@@ -1,0 +1,47 @@
+{
+  "period": 1,
+  "sth": {
+    "lid": "L1",
+    "period": 1,
+    "size": 50,
+    "timestamp": "2025-10-31T06:22:36Z",
+    "head": "2Eob7ETIhn0xDuEBaQzuoJC4nkTjFXZvwOUXiYVH+Rs=",
+    "signature": {
+      "Sig": null,
+      "ID": ""
+    }
+  },
+  "sth_threshold_signature": {
+    "sign": "0d6e489b04f08daa83c9110eddbe2b38458b846e1c1ce6fcd45ddee69c81ffef994e000fddce4ea98968d8f4b2ccdd01",
+    "signers": [
+      "M1",
+      "M2",
+      "M3"
+    ]
+  },
+  "srh": {
+    "CAID": "C1",
+    "period": 1,
+    "head": "PfynP4cfCJ2+FnOJClnvL+YZM2PkeuNSxzUl/kfW8UiTrYFIhPlYeASPWD3DFgs+mJTAlyN7+a1zjH/cOZQkYw==",
+    "timestamp": "2025-10-31T06:22:36Z",
+    "signature": {
+      "Sig": null,
+      "ID": ""
+    }
+  },
+  "srh_threshold_signature": {
+    "sign": "61639325d047f4c527e8cba910783083e9475b5f11e8f58faa9306afdb9017e07e91011c5a6aeed6410e0cfe8569748b",
+    "signers": [
+      "M1",
+      "M2",
+      "M3"
+    ]
+  },
+  "dcrv": {
+    "BitVector": "AAAAAAAAADIAAAAAAAAAAA=="
+  },
+  "dcrv_bits": [],
+  "dcrv_bin": "00000000_00000000_00000000_00000000_00000000_00000000_00",
+  "crv_bin": "00000000_00000000_00000000_00000000_00000000_00000000_00",
+  "prevcrv_bin": "00000000_00000000_00000000_00000000_00000000_00000000_00"
+}

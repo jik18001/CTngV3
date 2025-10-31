@@ -1,0 +1,5 @@
+{
+  "index": 5,
+  "previously_revoked": false,
+  "revoked_count": 1
+}

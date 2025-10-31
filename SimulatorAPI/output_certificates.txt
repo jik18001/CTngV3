@@ -1,0 +1,1051 @@
+[
+  {
+    "serial_number": 1,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 1 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "41VLpux2KP1OMraR/bcOemiL56mev1WxJZYf77MYiWc=",
+          "fEgB0n6K2O6SVJgD/U9pZNPObMOxLfteyPKlsM2q8Fg=",
+          "bIl9ekQCqBrMOkPeHM7vZTwS8wb2OCuWGc/citKYhyo=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 63
+      }
+    }
+  },
+  {
+    "serial_number": 2,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 2 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "5K2G3qTIC2LrWgYPwsRH3zUQFXkMxT/KHxMFy4+usZM=",
+          "fEgB0n6K2O6SVJgD/U9pZNPObMOxLfteyPKlsM2q8Fg=",
+          "bIl9ekQCqBrMOkPeHM7vZTwS8wb2OCuWGc/citKYhyo=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 62
+      }
+    },
+    "rn": 1
+  },
+  {
+    "serial_number": 3,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 3 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "5nu9lwt5acci0spwFayUbbctl04zkB8rDSh5twSkh/M=",
+          "VvpWSBBjpGHWKWGT1wFi2q4+CIEVuFf655lc74GkTk4=",
+          "bIl9ekQCqBrMOkPeHM7vZTwS8wb2OCuWGc/citKYhyo=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 61
+      }
+    },
+    "rn": 2
+  },
+  {
+    "serial_number": 4,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 4 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "86t5DneGcKY5kCLjGoByy73Xx5SB+VnrquH14dT9jwc=",
+          "VvpWSBBjpGHWKWGT1wFi2q4+CIEVuFf655lc74GkTk4=",
+          "bIl9ekQCqBrMOkPeHM7vZTwS8wb2OCuWGc/citKYhyo=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 60
+      }
+    },
+    "rn": 3
+  },
+  {
+    "serial_number": 5,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 5 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "SrVVg7lQsdYGKxYze/y1mcovh69FUB1sSY37zXIrors=",
+          "zqnWDlh6pcFQ1oVlJZe9t0BlHjrWMYtmKFKenWrBxOI=",
+          "tePmjorOYFt6FW1lEoMSH0US8qNYm2WsmRKqLmugPTg=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 59
+      }
+    },
+    "rn": 4
+  },
+  {
+    "serial_number": 6,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 6 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Kmg/mH+zll2cBLwt1yGZs6fYMCFfmaZO5bOGzilkqRI=",
+          "zqnWDlh6pcFQ1oVlJZe9t0BlHjrWMYtmKFKenWrBxOI=",
+          "tePmjorOYFt6FW1lEoMSH0US8qNYm2WsmRKqLmugPTg=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 58
+      }
+    },
+    "rn": 5
+  },
+  {
+    "serial_number": 7,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 7 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Ch0Tuo1dqDhTB/WeiZHEQOfhxSiv+nxQPuWPUqmrtNU=",
+          "EKSgPWn5JnpxR9eeE1vmu1hXCKiRHFKvgXpDs0mCckE=",
+          "tePmjorOYFt6FW1lEoMSH0US8qNYm2WsmRKqLmugPTg=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 57
+      }
+    },
+    "rn": 6
+  },
+  {
+    "serial_number": 8,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 8 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "HmR5B1tKCEZpyyRsToIrHij4oM79ZLC/U/IX4FBqXts=",
+          "EKSgPWn5JnpxR9eeE1vmu1hXCKiRHFKvgXpDs0mCckE=",
+          "tePmjorOYFt6FW1lEoMSH0US8qNYm2WsmRKqLmugPTg=",
+          "nrHVsbby4dN0Gx4Vvik+aNFim8iQLPBcM158EicDDEs=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 56
+      }
+    },
+    "rn": 7
+  },
+  {
+    "serial_number": 9,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 9 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "TB5zotdJRogMmLuNnAf/Zl3rMhXdBXSnNX9Z9cQgqB8=",
+          "QwcpOT52p5UDMUjg/ohrcwrCGBF+FmO1zNuLGtXomO8=",
+          "pFDiUs6cHMc+xanLqXr1YZiUpHlLipiuMDPRrs24sBE=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 55
+      }
+    },
+    "rn": 8
+  },
+  {
+    "serial_number": 10,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 10 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Kl4A4UFBa/xxhXjhJRUXKpjbBOX0YoczB1Vtt84MFjk=",
+          "QwcpOT52p5UDMUjg/ohrcwrCGBF+FmO1zNuLGtXomO8=",
+          "pFDiUs6cHMc+xanLqXr1YZiUpHlLipiuMDPRrs24sBE=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 54
+      }
+    },
+    "rn": 9
+  },
+  {
+    "serial_number": 11,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 11 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "LhJFpEhyt4USe3qkO9hdP2IWEHD/DuysGPdjd17gxhM=",
+          "iqxccWaLG+0/k1uxjg36/LIN0tNdf/06oXMSw9dExXI=",
+          "pFDiUs6cHMc+xanLqXr1YZiUpHlLipiuMDPRrs24sBE=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 53
+      }
+    },
+    "rn": 10
+  },
+  {
+    "serial_number": 12,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 12 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "BCjVyfjzC4ggosjVD5N4BmV0IliImf5gTronJjOZ2fU=",
+          "iqxccWaLG+0/k1uxjg36/LIN0tNdf/06oXMSw9dExXI=",
+          "pFDiUs6cHMc+xanLqXr1YZiUpHlLipiuMDPRrs24sBE=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 52
+      }
+    },
+    "rn": 11
+  },
+  {
+    "serial_number": 13,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 13 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "urNALC3nFko2TR8Pcz4LDR0YrJiEQqERwhOMPuRfK7A=",
+          "D/PeUufpCkNQU9klPeOuvkfB7USi7GytzkmPwlOd5Qk=",
+          "QhZ2J9WLy6ulVqn0YRmbm6oABZ/84HAoZrxVyByKYNY=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 51
+      }
+    },
+    "rn": 12
+  },
+  {
+    "serial_number": 14,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 14 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "K3aws796/5iIKy/DBBdiaYgF8ICBrvQiEw4MJRwkAlg=",
+          "D/PeUufpCkNQU9klPeOuvkfB7USi7GytzkmPwlOd5Qk=",
+          "QhZ2J9WLy6ulVqn0YRmbm6oABZ/84HAoZrxVyByKYNY=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 50
+      }
+    },
+    "rn": 13
+  },
+  {
+    "serial_number": 15,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 15 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "eVLIGCNJk07GKvgr4hE0WnvTB9CE7obspYwBB4lAMlY=",
+          "DpP/7mQxf4vaFXcehP3AWlR8mNZ0jDCeucs/ouhe9mo=",
+          "QhZ2J9WLy6ulVqn0YRmbm6oABZ/84HAoZrxVyByKYNY=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 49
+      }
+    },
+    "rn": 14
+  },
+  {
+    "serial_number": 16,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 16 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "8FL38rbfWlNybXpvEuY26iizTwAqiIm57/yzIgSwlOk=",
+          "DpP/7mQxf4vaFXcehP3AWlR8mNZ0jDCeucs/ouhe9mo=",
+          "QhZ2J9WLy6ulVqn0YRmbm6oABZ/84HAoZrxVyByKYNY=",
+          "dKW6yJWr5CCR0SO2vzOnGpz6IYZ7jfh+cdQCCJxI830=",
+          "wCPV+5l2kl01ak6pSbVItOSTGEI5k/H73RJ5GPFfWtA=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 48
+      }
+    },
+    "rn": 15
+  },
+  {
+    "serial_number": 17,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 17 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "ff/Yg4h0usBgLmhPp9KPJXtbsD2K28ovWSLHCCzm/io=",
+          "mVMRJNnYejsCUce0QTjhB4u4Aqw0Eg68c+IAB/aeS88=",
+          "LjxZ+mpFX7VxA9pdvqGwSGTpdJvTIKM25FzcGnkQt2A=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 47
+      }
+    },
+    "rn": 16
+  },
+  {
+    "serial_number": 18,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 18 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "SKllsBuTAMzodS4Y8jKYyI/bcX766NJWzh2YBevnZJU=",
+          "mVMRJNnYejsCUce0QTjhB4u4Aqw0Eg68c+IAB/aeS88=",
+          "LjxZ+mpFX7VxA9pdvqGwSGTpdJvTIKM25FzcGnkQt2A=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 46
+      }
+    },
+    "rn": 17
+  },
+  {
+    "serial_number": 19,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 19 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "7XwLTU0nrzGfZPabwu3v/ULJatiQUZzuPrOTIpS+OUA=",
+          "hEfBO+DbMl3os07OWzdWOsZWl4VV7U0Rju34nqD2828=",
+          "LjxZ+mpFX7VxA9pdvqGwSGTpdJvTIKM25FzcGnkQt2A=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 45
+      }
+    },
+    "rn": 18
+  },
+  {
+    "serial_number": 20,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 20 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "M4qQlSgs7SZmyQfj9sCan9Rd95jCiTSBkYcE+xxpkFg=",
+          "hEfBO+DbMl3os07OWzdWOsZWl4VV7U0Rju34nqD2828=",
+          "LjxZ+mpFX7VxA9pdvqGwSGTpdJvTIKM25FzcGnkQt2A=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 44
+      }
+    },
+    "rn": 19
+  },
+  {
+    "serial_number": 21,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 21 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "44PVFgL2GSycgOl7sbzcWOtqVf1RSyq08RJGj3lkbrk=",
+          "7J/+AYnrVBRarWOxrocDablKrzbrFgNiUNtd2GF1Tus=",
+          "oePgPQJLrittkJQnJpyklgunJ7vsPBLqPu7V3RsltBU=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 43
+      }
+    },
+    "rn": 20
+  },
+  {
+    "serial_number": 22,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 22 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "rxJSI6PyUAe9WU1QAi6NgM0n+JKd0LNJmNUq5vEI1ws=",
+          "7J/+AYnrVBRarWOxrocDablKrzbrFgNiUNtd2GF1Tus=",
+          "oePgPQJLrittkJQnJpyklgunJ7vsPBLqPu7V3RsltBU=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 42
+      }
+    },
+    "rn": 21
+  },
+  {
+    "serial_number": 23,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 23 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "ydJ8ziQtE3LfrrQgq7jSxpkxS0Vs6AUfpvhPFJuT0ps=",
+          "bzawI0mtSSyo0IG3LuqMn6Ftt7O4f84iNRjH8fiUw5U=",
+          "oePgPQJLrittkJQnJpyklgunJ7vsPBLqPu7V3RsltBU=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 41
+      }
+    },
+    "rn": 22
+  },
+  {
+    "serial_number": 24,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 24 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "LJ5279JV0uAt62lk56yucbD7ovLVGiF5GGYURTfXOsY=",
+          "bzawI0mtSSyo0IG3LuqMn6Ftt7O4f84iNRjH8fiUw5U=",
+          "oePgPQJLrittkJQnJpyklgunJ7vsPBLqPu7V3RsltBU=",
+          "1xN82bgxfjBViWxCL5p8RYt8JpusRodLb19p61c9aFs=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 40
+      }
+    },
+    "rn": 23
+  },
+  {
+    "serial_number": 25,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 25 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "iR17P4CzWTLna0c4aicA9yoN38wpTJ/mqvo+kOYBrt0=",
+          "M4FzBcnyTQcjiC14w0cVTETJmh+OA4bPesJcZuxocCA=",
+          "yT9J2I8EPCQ6kSe//kzImRqGeXBQseSIwFdZDnes6M4=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 39
+      }
+    },
+    "rn": 24
+  },
+  {
+    "serial_number": 26,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 26 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "RYjcu78G9MUTj5qYG72iQflPaeffd9aO9fQfK5xspto=",
+          "M4FzBcnyTQcjiC14w0cVTETJmh+OA4bPesJcZuxocCA=",
+          "yT9J2I8EPCQ6kSe//kzImRqGeXBQseSIwFdZDnes6M4=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 38
+      }
+    },
+    "rn": 25
+  },
+  {
+    "serial_number": 27,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 27 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "4OQHugZxq65sxJu44dBQfdOQ4I3lpFQaQFBLsmanvwc=",
+          "zhkVVKxRUUsYZJTWUGT2/+icdQ+l4fn8Haj/XEtP/vE=",
+          "yT9J2I8EPCQ6kSe//kzImRqGeXBQseSIwFdZDnes6M4=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 37
+      }
+    },
+    "rn": 26
+  },
+  {
+    "serial_number": 28,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 28 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "3wzeT6BtjH8GSB0Q3X2+fPEwDcV97cQbUdNMGbSY+eA=",
+          "zhkVVKxRUUsYZJTWUGT2/+icdQ+l4fn8Haj/XEtP/vE=",
+          "yT9J2I8EPCQ6kSe//kzImRqGeXBQseSIwFdZDnes6M4=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 36
+      }
+    },
+    "rn": 27
+  },
+  {
+    "serial_number": 29,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 29 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "I6ntgkBJwBXoWCVG2ZZZ1CxIONRlj2HD4e1oueEZ86U=",
+          "kLes0FLPJDMd4UxFKPq26/ETkXH0ILZBHPf9sVIW/Mc=",
+          "vcFvBuQDY+oJiKKXG77RyEJb1hnu7H2KDaWc/128NSE=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 35
+      }
+    },
+    "rn": 28
+  },
+  {
+    "serial_number": 30,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 30 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "a17qjZmP5WJTyvO46EevylTmIi4qpugxDw9KpGlKIX8=",
+          "kLes0FLPJDMd4UxFKPq26/ETkXH0ILZBHPf9sVIW/Mc=",
+          "vcFvBuQDY+oJiKKXG77RyEJb1hnu7H2KDaWc/128NSE=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 34
+      }
+    },
+    "rn": 29
+  },
+  {
+    "serial_number": 31,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 31 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Io7kNeRhdRUCEHZ5vWE2N0cFcp2uHlY1Pi4d/LVr/8Y=",
+          "D0guP5E+m81pXiuynctTwX4Vewj4emkt8uYIYGsvY5o=",
+          "vcFvBuQDY+oJiKKXG77RyEJb1hnu7H2KDaWc/128NSE=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 33
+      }
+    },
+    "rn": 30
+  },
+  {
+    "serial_number": 32,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 32 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "7PslHvzQhWlE+08+kQ8MZJINr2YTIFx8Rilh2xkGEvc=",
+          "D0guP5E+m81pXiuynctTwX4Vewj4emkt8uYIYGsvY5o=",
+          "vcFvBuQDY+oJiKKXG77RyEJb1hnu7H2KDaWc/128NSE=",
+          "N4l7Nm1KBE5TxdK3gSwNtULQwAEi00qcK0zGUQU11Ak=",
+          "MRI2BnD2J1lba9Q+Ay5v9v2j07u9EY7dBpOTLP19EuU=",
+          "kIbOM1cSWEhezfN6B6S+osAWUZ23vElEIRkSaCO7GKo="
+        ],
+        "Path": 32
+      }
+    },
+    "rn": 31
+  },
+  {
+    "serial_number": 33,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 33 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "6P2kI4Esi+UhFOH1fsusqGdcWmoGqCxdYqR/SWBWNm4=",
+          "h83oZ7BQGR7AICe+BxA16rAXQ7oQsEsiXZ5sEoEdSEo=",
+          "T1xbSUagYcdzBzSI14KiXDdOa40mvxmj9Wajm22z6Ic=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 31
+      }
+    },
+    "rn": 32
+  },
+  {
+    "serial_number": 34,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 34 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "z4GiNr7xyYqJcAWjZYRwlreCBx34K8rRnsa6RX3HJiY=",
+          "h83oZ7BQGR7AICe+BxA16rAXQ7oQsEsiXZ5sEoEdSEo=",
+          "T1xbSUagYcdzBzSI14KiXDdOa40mvxmj9Wajm22z6Ic=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 30
+      }
+    },
+    "rn": 33
+  },
+  {
+    "serial_number": 35,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 35 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Er4iKXzTbZEcaszBVq27GVjCDyaHLteADb1eDeesNH8=",
+          "f8jws7RCZ2Gfr6fp3Ec+R+rTXZuuNbOMVxYyqVzyPLc=",
+          "T1xbSUagYcdzBzSI14KiXDdOa40mvxmj9Wajm22z6Ic=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 29
+      }
+    },
+    "rn": 34
+  },
+  {
+    "serial_number": 36,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 36 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "GLaG/UzQL3ASiP4gho9FKRKjAmXkmDfVq5rfonhcNZE=",
+          "f8jws7RCZ2Gfr6fp3Ec+R+rTXZuuNbOMVxYyqVzyPLc=",
+          "T1xbSUagYcdzBzSI14KiXDdOa40mvxmj9Wajm22z6Ic=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 28
+      }
+    },
+    "rn": 35
+  },
+  {
+    "serial_number": 37,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 37 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "9tSwwvXIEpN2wKnAyNh+mT+TsP29RZyhD5CBt34FDlo=",
+          "+K+DFYwI4g42TRvtXN3Ncsj5Kli6NoWrXFxx6+dH6x4=",
+          "ZvfyU1MQrEbEip+UqtQqSZXMHog0I8bA7dxRnVAYOVs=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 27
+      }
+    },
+    "rn": 36
+  },
+  {
+    "serial_number": 38,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 38 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "pgsIhu0fIu2GC78NgofphzBM5kPp/1DHIBfBIq1tFHM=",
+          "+K+DFYwI4g42TRvtXN3Ncsj5Kli6NoWrXFxx6+dH6x4=",
+          "ZvfyU1MQrEbEip+UqtQqSZXMHog0I8bA7dxRnVAYOVs=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 26
+      }
+    },
+    "rn": 37
+  },
+  {
+    "serial_number": 39,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 39 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "chULxOhp9qNBq3uZaZN/HjxwGTCNjc6ARN01NUz8l8I=",
+          "f6MhyjF0aMaPgRiMYDawhewwcIZuJ/oXxnQSY42/Tho=",
+          "ZvfyU1MQrEbEip+UqtQqSZXMHog0I8bA7dxRnVAYOVs=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 25
+      }
+    },
+    "rn": 38
+  },
+  {
+    "serial_number": 40,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 40 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "W7sxDWq2bhG4uSb54OQOsoyOmX7C9aFzBcKlhe2OLZw=",
+          "f6MhyjF0aMaPgRiMYDawhewwcIZuJ/oXxnQSY42/Tho=",
+          "ZvfyU1MQrEbEip+UqtQqSZXMHog0I8bA7dxRnVAYOVs=",
+          "3+Sa6F9yeCn55UU4jTmc31hiMqRpWBU+Sk2hkrN+bmA=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 24
+      }
+    },
+    "rn": 39
+  },
+  {
+    "serial_number": 41,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 41 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "0UIetojH73RPWszYjXdIDvVLXbZbGB86xC0neWAti6A=",
+          "3HR7fbfz1XbI6VM8Kyp/FK8G3bJ5g2aPjqK05WBGcY0=",
+          "Dl/T/TEv+L/OfQQJsb9TmcHz99NlzsmW7Em8BQMlWbk=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 23
+      }
+    },
+    "rn": 40
+  },
+  {
+    "serial_number": 42,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 42 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "Oy9l0ZC3XV7Dvtm4RQ/GDJnfBhvBSColKjHlHt3SViY=",
+          "3HR7fbfz1XbI6VM8Kyp/FK8G3bJ5g2aPjqK05WBGcY0=",
+          "Dl/T/TEv+L/OfQQJsb9TmcHz99NlzsmW7Em8BQMlWbk=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 22
+      }
+    },
+    "rn": 41
+  },
+  {
+    "serial_number": 43,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 43 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "o8+ydR6BvG8CoZWyZOL+PiCPVJR+hmLg9kAJ3s8jTuI=",
+          "dayRzgb19IYfmCm9A7o4bCWht6pDg6HnliDwgyVQFO0=",
+          "Dl/T/TEv+L/OfQQJsb9TmcHz99NlzsmW7Em8BQMlWbk=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 21
+      }
+    },
+    "rn": 42
+  },
+  {
+    "serial_number": 44,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 44 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "S3+4IpJneYim/Had3l9h789e6TT0FJbgaXafiNoEl40=",
+          "dayRzgb19IYfmCm9A7o4bCWht6pDg6HnliDwgyVQFO0=",
+          "Dl/T/TEv+L/OfQQJsb9TmcHz99NlzsmW7Em8BQMlWbk=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 20
+      }
+    },
+    "rn": 43
+  },
+  {
+    "serial_number": 45,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 45 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "rTI/Qs2TYeF5IIILoTYhOV9/OCsYqX1pbwb0F4c0EVM=",
+          "uqEuAg73q0hBNESp7ZMHmf5YdeilN/njiKAezRf8RcM=",
+          "nTFa8FyxiiPM6AbOUorBUXTsgv5s+Vk/gb7t8nTEtPY=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 19
+      }
+    },
+    "rn": 44
+  },
+  {
+    "serial_number": 46,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 46 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "rpcXigufmrv+tQy+rMk7dgaHyolhXPzQjgcuY89nbNs=",
+          "uqEuAg73q0hBNESp7ZMHmf5YdeilN/njiKAezRf8RcM=",
+          "nTFa8FyxiiPM6AbOUorBUXTsgv5s+Vk/gb7t8nTEtPY=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 18
+      }
+    },
+    "rn": 45
+  },
+  {
+    "serial_number": 47,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 47 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "IEyhSGQSoFyhoqWJrvxyiaTs+rNlwtBYJGY9AaRzDKY=",
+          "CuYCTBa4FRjoDI5kZncHvdpLPNKebO6WVw93wLS+oAU=",
+          "nTFa8FyxiiPM6AbOUorBUXTsgv5s+Vk/gb7t8nTEtPY=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 17
+      }
+    },
+    "rn": 46
+  },
+  {
+    "serial_number": 48,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 48 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "+P5e7wENNBsJNEFEGBEJ615XQ7k6H2yuO/TKBFU1E18=",
+          "CuYCTBa4FRjoDI5kZncHvdpLPNKebO6WVw93wLS+oAU=",
+          "nTFa8FyxiiPM6AbOUorBUXTsgv5s+Vk/gb7t8nTEtPY=",
+          "JjhqW3FaD6hWD1X8pBCJZRh8Y8RO6nEFX0HBAe2ki+U=",
+          "oSOHQq+3KxVlLTvhKIlEqSMWp2rPLqLLPxpOKFPDGN4=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 16
+      }
+    },
+    "rn": 47
+  },
+  {
+    "serial_number": 49,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 49 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "lvwfRBXpRkPw1UqDKXhuLokDEdDuaHFuL843KPhhI08=",
+          "4vIaqEWkB/rB1QzowuCvc9/G1dzijvRYEgh4p3Dbkrc=",
+          "twCdXI4MWCstUxO15KbAwm3dusS15sr+gPqaM5VB/fQ=",
+          "KHCNPqlRRwa5+MP6WktqskNLZnnqg2C3cLWT6UPyQts=",
+          "+Bdn+RcYYAFKan1560MvVSWhQXqyXjAwqmlZBcyyDPw=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 15
+      }
+    },
+    "rn": 48
+  },
+  {
+    "serial_number": 50,
+    "ca_id": "C1",
+    "logger_id": "L1",
+    "issued_at": "2025-10-31T06:22:36Z",
+    "payload": "dummy certificate 50 for C1/L1",
+    "poi": {
+      "proof": {
+        "Siblings": [
+          "GqB7G/gUDtbCS00Cbjw9Gz5FOrM+fOOOAlTRWzc/EUc=",
+          "4vIaqEWkB/rB1QzowuCvc9/G1dzijvRYEgh4p3Dbkrc=",
+          "twCdXI4MWCstUxO15KbAwm3dusS15sr+gPqaM5VB/fQ=",
+          "KHCNPqlRRwa5+MP6WktqskNLZnnqg2C3cLWT6UPyQts=",
+          "+Bdn+RcYYAFKan1560MvVSWhQXqyXjAwqmlZBcyyDPw=",
+          "Eg3r9Bb4H5IiMVTMRU41WrwbzHVIxkYT0u9YVwd29ZA="
+        ],
+        "Path": 14
+      }
+    },
+    "rn": 49
+  }
+]

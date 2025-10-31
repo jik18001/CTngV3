@@ -3,7 +3,7 @@
     "monitor_id": "M2",
     "entity_id": "L1",
     "entity_type": "Logger",
-    "converge_time": 14.932505644999999,
+    "converge_time": 15.373354136,
     "traffic": "12.72 MB",
     "update_count": 2
   },
@@ -11,9 +11,9 @@
     "monitor_id": "M2",
     "entity_id": "L2",
     "entity_type": "Logger",
-    "converge_time": 16.576691207,
-    "traffic": "25.43 MB",
-    "update_count": 4
+    "converge_time": 16.519583131,
+    "traffic": "12.72 MB",
+    "update_count": 2
   },
   {
     "monitor_id": "M2",

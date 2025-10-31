@@ -2,8 +2,8 @@ Configuration Loaded: 2 CA(s), 2 Logger(s), 4 Monitor(s)
 L1
 [129 40 170 97 20 60 79 251 190 224 120 205 18 209 238 204 255 112 224 122 128 97 67 123 179 166 155 124 143 161 177 197]
 [50 146 223 226 3 41 15 218 88 30 160 242 141 234 117 21 216 14 104 62 97 36 47 95 85 84 167 150 139 204 165 118]
-Update sent to 127.0.2.32:8006, Traffic: 6667459 bytes
-Update sent to 127.0.2.30:8004, Traffic: 6667459 bytes
 Update sent to 127.0.2.33:8007, Traffic: 6667459 bytes
 Update sent to 127.0.2.31:8005, Traffic: 6667459 bytes
+Update sent to 127.0.2.30:8004, Traffic: 6667459 bytes
+Update sent to 127.0.2.32:8006, Traffic: 6667459 bytes
 Total traffic sent for EEA updates: 26669836 bytes
